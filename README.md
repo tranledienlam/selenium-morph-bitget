@@ -38,7 +38,7 @@ Trong trường hợp quá trình tải tự động thất bại, tool sẽ m�
 
 ## 🌐 Giới thiệu
 
-📌 **Trang dự án**: [cess.network/interstellarairdrop](https://cess.network/interstellarairdrop/?code=3043048)
+📌 **Trang dự án**: [hub.morphl2.io](https://hub.morphl2.io/loyalty?referral_code=EXALJAYT)
 
 <p align="center">
     <img src="intro.jpg" alt="Giới thiệu">
@@ -49,8 +49,8 @@ Trong trường hợp quá trình tải tự động thất bại, tool sẽ m�
 ## 🎬 Video demo
 
 <p align="center">
-    <a href="https://youtu.be/W92xKrw16Ak">
-        <img src="https://img.youtube.com/vi/W92xKrw16Ak/maxresdefault.jpg" alt="Xem video demo">
+    <a href="https://youtu.be/NslVozSVVxQ">
+        <img src="https://img.youtube.com/vi/NslVozSVVxQ/maxresdefault.jpg" alt="Xem video demo">
     </a>
 </p>
 
