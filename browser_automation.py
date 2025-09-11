@@ -1042,7 +1042,18 @@ class Node:
             self.log(f'Lỗi - không xác định khi cuộn: {e}')
             
         return False
-    
+
+    def scroll_to_bottom(self, wait: float|None = None):
+        wait = self._get_wait(wait)
+        Utility.wait_time(wait)
+        try:
+            self._driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
+            self.log("Đã scroll xuống cuối trang")
+            return True
+        except Exception as e:
+            self.log(f"Lỗi khi scroll xuống cuối: {e}")
+            return False
+            
     def ask_ai(self, prompt: str, is_image: bool = True, wait: float|None = None) -> str|None:
         '''
         Gửi prompt và hình ảnh (nếu có) đến AI để phân tích và nhận kết quả.

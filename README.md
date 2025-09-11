@@ -1,4 +1,4 @@
-# AUTOMATION MORPH + BITGET WALLET với Selenium Python
+~~# AUTOMATION MORPH + BITGET WALLET với Selenium Python~~ (End 11/9/2025)
 
 ## ⚠ Lưu ý quan trọng
 

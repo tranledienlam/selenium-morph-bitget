@@ -31,6 +31,7 @@ class Auto:
         try_times = 2
         while try_times > 0:
             if self.node.find(By.XPATH, '//span[contains(text(),"Welcome to Morph HUB")]'):
+                self.node.scroll_to_bottom()
                 self.node.log('Tab đã loaded')
                 return True
             try_times -=1
